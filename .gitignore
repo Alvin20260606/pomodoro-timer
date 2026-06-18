@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Settings (contains user-specific data)
+pomodoro_settings.json
+
+# IDE
+.vscode/
+.idea/
